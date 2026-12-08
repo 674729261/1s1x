@@ -83,9 +83,9 @@ static const int ps2_scancode_e0_to_am[256] = {
     [0x1C] = AM_KEY_RETURN,                             /* keypad Enter */
     [0x1D] = AM_KEY_RCTRL,       [0x35] = AM_KEY_SLASH, /* keypad slash */
     [0x38] = AM_KEY_RALT,        [0x47] = AM_KEY_HOME,
-    [0x48] = AM_KEY_UP,          [0x49] = AM_KEY_PAGEUP,
-    [0x4B] = AM_KEY_LEFT,        [0x4D] = AM_KEY_RIGHT,
-    [0x4F] = AM_KEY_END,         [0x50] = AM_KEY_DOWN,
+    [0x75] = AM_KEY_UP,          [0x49] = AM_KEY_PAGEUP,
+    [0x6B] = AM_KEY_LEFT,        [0x74] = AM_KEY_RIGHT,
+    [0x4F] = AM_KEY_END,         [0x72] = AM_KEY_DOWN,
     [0x51] = AM_KEY_PAGEDOWN,    [0x52] = AM_KEY_INSERT,
     [0x53] = AM_KEY_DELETE,      [0x5B] = AM_KEY_APPLICATION,
     [0x5C] = AM_KEY_APPLICATION, [0x5D] = AM_KEY_APPLICATION,
