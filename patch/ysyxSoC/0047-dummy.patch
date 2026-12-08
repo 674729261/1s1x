@@ -1,0 +1,24 @@
+From 0ed97200bf39c657596e7a2de85892d2868aa92f Mon Sep 17 00:00:00 2001
+From: Shitful <2292683261@qq.com>
+Date: Wed, 9 Dec 2026 00:59:04 +0800
+Subject: [PATCH 47/47] dummy
+
+---
+ Makefile | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/Makefile b/Makefile
+index 585ca7d0..346cba86 100644
+--- a/Makefile
++++ b/Makefile
+@@ -2,6 +2,7 @@ V_FILE_GEN   = build/ysyxSoCTop.sv
+ V_FILE_FINAL = build/ysyxSoCFull.v
+ SCALA_FILES = $(shell find src/ -name "*.scala")
+ 
++
+ # Firtool version
+ FIRTOOL_VERSION = 1.105.0
+ FIRTOOL_PATCH_DIR = $(shell pwd)/patch/firtool
+-- 
+2.56.1
+
