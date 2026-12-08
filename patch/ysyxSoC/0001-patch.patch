@@ -1,7 +1,7 @@
-From b7b6eacd2b1958d455e66382918c266582a8eb76 Mon Sep 17 00:00:00 2001
+From 41b295e3c7a1290bfc3ad2df4574f560bf423e96 Mon Sep 17 00:00:00 2001
 From: Shitful <2292683261@qq.com>
 Date: Sun, 7 Jun 2026 16:07:01 +0800
-Subject: [PATCH 01/47] patch
+Subject: [PATCH 01/46] patch
 
 ---
  .gitignore                                    |   4 +
@@ -73,12 +73,12 @@ index 00000000..69f31be3
 +runner.dialect = scala213
 \ No newline at end of file
 diff --git a/Makefile b/Makefile
-index c30262ea..0d2ecd84 100644
+index 70af8d70..35cc3bbe 100644
 --- a/Makefile
 +++ b/Makefile
 @@ -24,5 +24,6 @@ clean:
  dev-init:
- 	git submodule update --init --recursive
+ 	git submodule update --init --recursive --depth 1
  	cd rocket-chip && git apply ../patch/rocket-chip.patch
 +# 	git apply ../patch/0001-AXI-resp-2-b11-bug.patch || true
  

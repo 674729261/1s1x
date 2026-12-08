@@ -1,7 +1,7 @@
-From e97161d60827577662a23088681baff169aa77b3 Mon Sep 17 00:00:00 2001
+From 89670bd4bff0e4614ee8d97acbefa8b8f4ddf6e6 Mon Sep 17 00:00:00 2001
 From: Shitful <2292683261@qq.com>
 Date: Sun, 7 Jun 2026 17:50:30 +0800
-Subject: [PATCH 04/47] patch2
+Subject: [PATCH 04/46] patch2
 
 ---
  0001-patch.patch       | 6024 ----------------------------------------
@@ -6075,7 +6075,7 @@ index d8c622d4..00000000
 -2.54.0
 -
 diff --git a/Makefile b/Makefile
-index 75a1bca9..575e25a4 100644
+index 6551ef12..6fc8bcf7 100644
 --- a/Makefile
 +++ b/Makefile
 @@ -9,6 +9,8 @@ FIRTOOL_PATCH_DIR = $(shell pwd)/patch/firtool
@@ -6088,7 +6088,7 @@ index 75a1bca9..575e25a4 100644
  	CHISEL_FIRTOOL_PATH=$(FIRTOOL_PATCH_DIR)/firtool-$(FIRTOOL_VERSION)/bin \
  	mill -i ysyxsoc.runMain ysyx.Elaborate --target-dir $(@D)
 @@ -25,7 +27,6 @@ dev-init:
- 	git submodule update --init --recursive
+ 	git submodule update --init --recursive --depth 1
  	cd rocket-chip && git apply ../patch/rocket-chip.patch
  # 	git apply ../patch/0001-AXI-resp-2-b11-bug.patch || true
 -	sed -i  "s/RegNext(r_sel0)/Reg(Bool())/g" src/main/scala/amba/axi4/SRAM.scala || true
